@@ -1,16 +1,14 @@
-# 1) Store an integer value in `a`.
-a = 10
-# 2) Print the datatype of `a` using `type()`.
-print ("datatype of a is",type (a) )
-# 3) Store a decimal (float) value in `b`.
-b = 11.5
-# 4) Print the datatype of `b` using `type()`.
-print ("datatype of b is",type (b) )
-# 5) Store a text (string) value in `c`.
-c = "story"
-# 6) Print the datatype of `c` using `type()`.
-print ("datatype of c is",type (c) )
-# 7) Store a boolean value (True/False) in `d`.
-d = True
-# 8) Print the datatype of `d` using `type()`.
-print ("datatype of d is",type (d) )
+# 1) Store the values for each tree in separate variables: tree1, tree2, tree3, tree4, tree5
+tree1 = 10
+tree2 = 12
+tree3 = 16
+tree4 = 18
+tree5 = 8
+# 2) Add all 5 tree values and store the result in `sum`
+sum = tree1 + tree2 + tree3 + tree4 + tree5
+# 3) Print the total (`sum`) of all 5 trees
+print("Total of all 5 trees:", sum)
+# 4) Divide `sum` by 5 to find the average and store it in `average`
+average = sum / 5
+# 5) Print the average (`average`) of all 5 trees
+print("Average of all 5 trees:", average)
