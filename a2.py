@@ -1,32 +1,12 @@
-# 1) Ask the user to enter the number of electricity units consumed and store it in `units`.
-units= int(input("Enter the number of electricity units consumed:"))
-# 2) Use if–elif–else to decide the cost based on `units`:
-#    - If `units` is less than 50:
-#      Set `amount` as units × 2.60 and set `surcharge` as 25.
-#    - Else if `units` is 100 or less:
-#      Set `amount` as (cost for first 50 units) + (remaining units × 3.25)
-#      Set `surcharge` as 35.
-#    - Else if `units` is 200 or less:
-#      Set `amount` as (cost for first 50 units) + (cost for next 50 units) + (remaining units × 5.26)
-if units < 50:
-    amount = units * 2.60
-    surcharge = 25
-elif units <= 100:
-    amount = (50 * 2.60) + ((units - 50) * 3.25)
-    surcharge = 35
-elif units <= 200:
-    amount = (50 * 2.60) + (50 * 3.25) + ((units - 100) * 5.26)
-    surcharge = 45
-else:
-    amount = (50 * 2.60) + (50 * 3.25) + (100 * 5.26) + ((units - 200) * 8.45)
-    surcharge = 75   
-#      Set `surcharge` as 45.
-#    - Else (units more than 200):
-#      Set `amount` as (cost for first 50) + (next 50) + (next 100) + (remaining units × 8.45)
-#      Set `surcharge` as 75.
+# 1) Ask the user to enter a word or sentence and store it in `string`.
 
-# 3) Calculate the final bill:
-#    total = amount + surcharge
-total = amount + surcharge
-# 4) Print the electricity bill (`total`) in 2 decimal places.
-print("Electricity bill: %.2f" % total)
+# 2) Create an empty string called `string2`.
+#    (This will store the reversed version.)
+
+# 3) Loop through each character `i` in `string`:
+#    - Add the character `i` in front of `string2`
+#    - This builds the reversed string step by step.
+
+# 4) Print the original string (`string`).
+
+# 5) Print the reversed string (`string2`).
